@@ -1,5 +1,5 @@
-# Job matches: 2026-12-20 17:29 UTC
+# Job matches: 2026-12-21 21:17 UTC
 
-0 new matches out of 396 jobs scanned.
+0 new matches out of 393 jobs scanned.
 
 Nothing new above the score threshold today.
